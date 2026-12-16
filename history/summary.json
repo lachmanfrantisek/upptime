@@ -70,15 +70,15 @@
     "url": "https://metalignum.cz",
     "icon": "https://icons.duckduckgo.com/ip3/metalignum.cz.ico",
     "slug": "metalignum-word-press",
-    "status": "down",
+    "status": "up",
     "uptime": "99.44%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.44%",
     "time": 1813,
-    "timeDay": 1484,
-    "timeWeek": 1726,
+    "timeDay": 1622,
+    "timeWeek": 1729,
     "timeMonth": 1760,
     "timeYear": 1813,
     "dailyMinutesDown": {
@@ -87,7 +87,7 @@
       "2026-10-12": 24,
       "2026-10-14": 651,
       "2026-10-13": 710,
-      "2026-12-16": 0
+      "2026-12-16": 1
     }
   },
   {
