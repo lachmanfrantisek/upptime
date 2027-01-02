@@ -13,7 +13,7 @@
     "time": 749,
     "timeDay": 997,
     "timeWeek": 736,
-    "timeMonth": 731,
+    "timeMonth": 727,
     "timeYear": 749,
     "dailyMinutesDown": {
       "2026-06-30": 94,
@@ -35,7 +35,7 @@
     "time": 726,
     "timeDay": 1004,
     "timeWeek": 680,
-    "timeMonth": 713,
+    "timeMonth": 714,
     "timeYear": 726,
     "dailyMinutesDown": {
       "2026-06-30": 89,
@@ -57,7 +57,7 @@
     "time": 771,
     "timeDay": 1087,
     "timeWeek": 730,
-    "timeMonth": 806,
+    "timeMonth": 813,
     "timeYear": 771,
     "dailyMinutesDown": {
       "2026-06-30": 84,
@@ -70,23 +70,24 @@
     "url": "https://metalignum.cz",
     "icon": "https://icons.duckduckgo.com/ip3/metalignum.cz.ico",
     "slug": "metalignum-word-press",
-    "status": "up",
+    "status": "down",
     "uptime": "99.48%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.48%",
     "time": 1811,
     "timeDay": 1927,
     "timeWeek": 1634,
-    "timeMonth": 1775,
+    "timeMonth": 1770,
     "timeYear": 1811,
     "dailyMinutesDown": {
       "2026-06-30": 80,
       "2026-07-19": 61,
       "2026-10-12": 24,
       "2026-10-14": 651,
-      "2026-10-13": 710
+      "2026-10-13": 710,
+      "2027-01-02": 0
     }
   },
   {
@@ -103,7 +104,7 @@
     "time": 691,
     "timeDay": 949,
     "timeWeek": 635,
-    "timeMonth": 646,
+    "timeMonth": 651,
     "timeYear": 691,
     "dailyMinutesDown": {
       "2026-06-30": 75,
@@ -146,7 +147,7 @@
     "time": 635,
     "timeDay": 756,
     "timeWeek": 609,
-    "timeMonth": 630,
+    "timeMonth": 635,
     "timeYear": 635,
     "dailyMinutesDown": {
       "2026-06-30": 65,
@@ -188,7 +189,7 @@
     "time": 746,
     "timeDay": 679,
     "timeWeek": 608,
-    "timeMonth": 702,
+    "timeMonth": 698,
     "timeYear": 746,
     "dailyMinutesDown": {
       "2026-06-30": 55,
@@ -209,7 +210,7 @@
     "time": 913,
     "timeDay": 856,
     "timeWeek": 761,
-    "timeMonth": 880,
+    "timeMonth": 869,
     "timeYear": 913,
     "dailyMinutesDown": {
       "2026-06-30": 51,
@@ -230,7 +231,7 @@
     "time": 866,
     "timeDay": 848,
     "timeWeek": 724,
-    "timeMonth": 835,
+    "timeMonth": 831,
     "timeYear": 866,
     "dailyMinutesDown": {
       "2026-06-30": 46,
@@ -251,7 +252,7 @@
     "time": 631,
     "timeDay": 756,
     "timeWeek": 561,
-    "timeMonth": 622,
+    "timeMonth": 626,
     "timeYear": 631,
     "dailyMinutesDown": {
       "2026-06-30": 41,
